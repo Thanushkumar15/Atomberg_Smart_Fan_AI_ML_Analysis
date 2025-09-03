@@ -1,0 +1,21 @@
+# Python cache
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.env
+venv/
+ENV/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Output folder
+outputs/
+
+# OS/system files
+.DS_Store
+Thumbs.db
